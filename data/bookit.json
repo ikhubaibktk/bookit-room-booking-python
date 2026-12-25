@@ -1,0 +1,31 @@
+{
+  "rooms": [
+    {
+      "id": 1,
+      "city": "Islamabad",
+      "address": "F-7 Markaz",
+      "rent": 8000
+    },
+    {
+      "id": 2,
+      "city": "Lahore",
+      "address": "Gulberg III",
+      "rent": 6500
+    },
+    {
+      "id": 3,
+      "city": "Karachi",
+      "address": "Clifton Block 5",
+      "rent": 9000
+    },
+    {
+      "id": 4,
+      "city": "Murree",
+      "address": "Mall Road",
+      "rent": 12000
+    }
+  ],
+  "bookings": [],
+  "next_room_id": 5,
+  "next_booking_id": 1
+}
