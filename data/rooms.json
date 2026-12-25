@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "city": "Islamabad",
+    "address": "F-7 Markaz, Islamabad",
+    "rent": 8000,
+    "booked": false
+  },
+  {
+    "id": 2,
+    "city": "Lahore",
+    "address": "Gulberg III, Lahore",
+    "rent": 6500,
+    "booked": false
+  },
+  {
+    "id": 3,
+    "city": "Karachi",
+    "address": "Clifton Block 5, Karachi",
+    "rent": 9000,
+    "booked": false
+  },
+  {
+    "id": 4,
+    "city": "Murree",
+    "address": "Mall Road, Murree",
+    "rent": 12000,
+    "booked": false
+  }
+]
